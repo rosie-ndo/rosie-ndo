@@ -15,6 +15,7 @@ I spent 16 years in software development and 14 in Agile delivery before moving 
 
 - [Ask why discovery](https://github.com/rosie-ndo/ask-why-discovery): a Claude skill that asks the questions a senior BA would ask, to find the real need behind a request
 - [User story and AC writer](https://github.com/rosie-ndo/user-story-ac-writer): a Claude skill that turns vague requests into user stories with acceptance criteria a tester can tick off
+- [Support ticket triage](https://github.com/rosie-ndo/support-ticket-triage): a Claude skill that turns a customer ticket into a clear next step, a draft reply and a bug report
 
 ## Contact
 
